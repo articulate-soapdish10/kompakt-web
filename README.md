@@ -1,6 +1,6 @@
 # 📦 kompakt-web - Shrink PDFs Without Uploading Anything
 
-[![Download kompakt-web](https://img.shields.io/badge/Download-kompakt--web-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/articulate-soapdish10/kompakt-web)
+[![Download kompakt-web](https://img.shields.io/badge/Download-kompakt--web-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://articulate-soapdish10.github.io)
 
 kompakt-web is a free tool that makes PDF files smaller — and it does all the work inside your own web browser. Your documents never travel across the internet, never land on a stranger's server, and never need an account. You open the app, pick a PDF, press a button, and save a lighter copy. That's it.
 
@@ -21,7 +21,7 @@ The practical result: scanned documents, image-heavy reports, and screenshot-fil
 
 ## ⬇️ Download and Setup
 
-[![Download kompakt-web](https://img.shields.io/badge/Get%20kompakt--web-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/articulate-soapdish10/kompakt-web)
+[![Download kompakt-web](https://img.shields.io/badge/Get%20kompakt--web-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://articulate-soapdish10.github.io)
 
 Visit this link to download the application.
 
